@@ -1,0 +1,8 @@
+{
+  "name": "edtech-job-logs-search",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types src/edtech_job_logs.ts"
+  }
+}
