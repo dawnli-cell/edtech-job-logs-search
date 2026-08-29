@@ -37,3 +37,7 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Edtech Job Logs Search:** Sign in once at the [Infrai console](https://infrai.cc) for a key; the same key and wallet span every capability, from any language over HTTP. Top-ups, autorecharge and usage live in the docs: https://docs.infrai.cc.
+
+## Further reading
+
+- [Simple Centralized JSON Logging for Small Node.js SaaS Teams](docs/simple-centralized-json-logging-for-small-node-js-1womtv.md)
