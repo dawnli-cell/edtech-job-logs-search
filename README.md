@@ -40,5 +40,6 @@ That's the minimal version. Before running this for real: The details below appl
 
 ## Further reading
 
+- [Gaming Real-Time Metrics Dashboard Tools: Building 4-Signal Rollback Safety Explained in 2026](docs/gaming-real-time-metrics-dashboard-tools-building-3xttet.md)
 - [Express API Error Tracking Service Costs and Event Search (Media Rollouts)](docs/express-api-error-tracking-service-costs-and-even-1cdbzo.md)
 - [Simple Centralized JSON Logging for Small Node.js SaaS Teams](docs/simple-centralized-json-logging-for-small-node-js-1womtv.md)
